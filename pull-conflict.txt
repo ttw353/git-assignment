@@ -1,1 +1,1 @@
-Change from Repo B
+Resolved change from Repo A and Repo B
